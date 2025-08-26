@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi there, I'm Meriem 👋
 
-<!--
-**meriemab66/meriemaB66** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **PhD Student in Theoretical Physics** | University of Biskra  
+🔭 Research focus: Quantum Mechanics, Schrödinger Equation in (de Sitter / Anti-de Sitter) spaces  
+⚛️ Developing **NU-Solver**: A Python implementation of the parametric Nikiforov–Uvarov method  
+💡 Passionate about **quantum computing**, **symbolic computation**, and bridging physics with technology.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- **Languages:** Python, LaTeX  
+- **Libraries:** SymPy, NumPy, Matplotlib, Qiskit  
+- **Tools:** Git, Overleaf, Jupyter, VS Code, Linux  
+
+---
+
+## 📌 Featured Projects
+🔹 [NU-Solver](https://github.com/meriemab66/nu-solver) — Python implementation of the extended NU method for solving Schrödinger-type equations.  
+🔹 [Quantum Molecules](https://github.com/meriemab66/quantum-molecules) — Applications of PHO & Kratzer potentials to diatomic molecules (CaF, BaH, NaK, etc.).  
+🔹 [Qiskit Demos](https://github.com/meriemab66/qiskit-demos) — Educational notebooks (quantum circuits, VQE, Bloch sphere).  
+
+---
+
+## 🌱 Currently working on
+- Completing my **PhD thesis** on quantum deformation effects in molecular systems.  
+- Linking **quantum physics research** with **quantum computing** simulations.  
+- Preparing **open-source educational notebooks** for physicists.  
+
+---
+
+## 📫 Connect with me
+- 🔗 [LinkedIn](https://linkedin.com/in/your-profile)  
+- 📧 meriem.abdelaziz@univ-biskra.dz  
+
+---
+
+✨ *“Exploring the quantum world, one equation at a time.”* ✨
