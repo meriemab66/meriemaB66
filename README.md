@@ -15,9 +15,6 @@
 ---
 
 ## 📌 Featured Projects
-🔹 [NU-Solver](https://github.com/meriemab66/nu-solver) — Python implementation of the extended NU method for solving Schrödinger-type equations.  
-🔹 [Quantum Molecules](https://github.com/meriemab66/quantum-molecules) — Applications of PHO & Kratzer potentials to diatomic molecules (CaF, BaH, NaK, etc.).  
-🔹 [Qiskit Demos](https://github.com/meriemab66/qiskit-demos) — Educational notebooks (quantum circuits, VQE, Bloch sphere).  
 
 ---
 
