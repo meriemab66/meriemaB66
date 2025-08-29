@@ -2,7 +2,7 @@
 
 🎓 **PhD Student in Theoretical Physics** | University of Biskra  
 🔭 Research focus: Quantum Mechanics, Schrödinger Equation in (de Sitter / Anti-de Sitter) spaces  
-⚛️ Developing **NU-Solver**: A Python implementation of the parametric Nikiforov–Uvarov method  
+⚛️ Developing  Solver with python 
 💡 Passionate about **quantum computing**, **symbolic computation**, and bridging physics with technology.  
 
 ---
