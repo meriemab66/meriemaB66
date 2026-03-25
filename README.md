@@ -1,32 +1,17 @@
-# Hi there, I'm Meriem 👋
+Hi there, I'm Meriem 👋
 
-🎓 **PhD Student in Theoretical Physics** | University of Biskra  
-🔭 Research focus: Quantum Mechanics, Schrödinger Equation in (de Sitter / Anti-de Sitter) spaces  
-⚛️ Developing  Solver with python 
-💡 Passionate about **quantum computing**, **symbolic computation**, and bridging physics with technology.  
+🎓 PhD in Theoretical Physics  
+💻 Python developer specialized in computational modeling and simulation  
+📊 Passionate about data-driven problem solving and quantitative analysis  
 
----
+🔬 I develop numerical and analytical solutions for complex systems and translate them into computational workflows using Python.
 
-## 🛠️ Tech Stack
-- **Languages:** Python, LaTeX  
-- **Libraries:** SymPy, NumPy, Matplotlib, Qiskit  
-- **Tools:** Git, Overleaf, Jupyter, VS Code, Linux  
-
----
-
-## 📌 Featured Projects
-
----
-
-## 🌱 Currently working on
-- Completing my **PhD thesis** on quantum deformation effects in molecular systems.  
-- Linking **quantum physics research** with **quantum computing** simulations.  
-- Preparing **open-source educational notebooks** for physicists.  
+🚀 Currently transitioning from academic research to data science and quantitative roles.
 
 ---
 
 ## 📫 Connect with me
-- 🔗 [LinkedIn](https://linkedin.com/in/your-profile)  
+- 🔗 (https://www.linkedin.com/in/meriem-abdelaziz-5751a5320/)
   
 
 ---
